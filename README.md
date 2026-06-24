@@ -20,14 +20,7 @@
       </div>
     </div>
   </nav>
-  <main class="pt-20">
-    <!-- Hero Section -->
-    <section class="relative py-20 px-6 border-b-3 border-on-background overflow-hidden grid-pattern">
-      <div class="absolute inset-0 node-pattern pointer-events-none"></div>
-      <div class="max-w-[1000px] mx-auto relative z-10">
-        <div class="inline-flex items-center gap-2 bg-neo-yellow text-neo-black font-label text-[10px] font-black px-3 py-1 border-2 border-on-background mb-6 uppercase tracking-widest">
-          <span class="material-symbols-outlined text-xs">hub</span>
-          PROTOCOL: GENERATIVE_ENGINE_OPTIMIZATION_2026
+  <main class="pt-20"
         </div>
         <h1 class="font-headline font-black text-4xl md:text-6xl lg:text-7xl uppercase leading-none tracking-tighter mb-8 max-w-4xl">
           AI SEO Built to <span class="bg-neo-yellow px-2">Capture Buyers</span>, Not Just Search Traffic
@@ -518,22 +511,3 @@
       </div>
     </footer>
   </main>
-  <!-- FAB -->
-  <a href="https://sites.google.com/view/heywebps/contact?authuser=0" aria-label="Quick Sync" class="fixed bottom-8 right-8 bg-neo-yellow text-neo-black w-16 h-16 border-3 border-neo-black shadow-[6px_6px_0px_0px_rgba(26,26,26,1)] flex items-center justify-center hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(26,26,26,1)] transition-all z-50 group">
-    <span class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform">automation</span>
-  </a>
-  <script>
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth'
-          });
-        }
-      });
-    });
-  </script>
-</body>
-</html>
